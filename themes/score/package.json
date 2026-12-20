@@ -19,7 +19,7 @@
   "devDependencies": {
     "@slidev/cli": "^53.0.0",
     "@slidev/types": "^53.0.0",
-    "markdown-it": "^14.3.3"
+    "markdown-it": "^14.3.4"
   },
   "slidev": {
     "colorSchema": "light",
