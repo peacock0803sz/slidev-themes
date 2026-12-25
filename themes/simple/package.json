@@ -18,7 +18,7 @@
   "dependencies": {
     "@slidev/types": "^53.0.0",
     "qrcode": "^1.5.4",
-    "shiki": "^4.5.0"
+    "shiki": "^4.8.2"
   },
   "devDependencies": {
     "@slidev/cli": "^53.0.0",

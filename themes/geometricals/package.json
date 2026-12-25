@@ -29,6 +29,6 @@
   "dependencies": {
     "@slidev/types": "^53.0.0",
     "@vitejs/plugin-vue": "^6.0.11",
-    "shiki": "^4.5.0"
+    "shiki": "^4.8.2"
   }
 }
